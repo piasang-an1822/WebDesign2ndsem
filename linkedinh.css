@@ -1,0 +1,48 @@
+.linkedin{
+    background-color: rgb(10,102,194);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    width: 400px;
+    height: 40px; 
+    padding: 10px;
+    padding-left:20px;
+    padding-right: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: opacity 0.15s
+}
+
+.linkedin:hover{
+    opacity: 0.8;
+}
+.linkedin:active{
+    opacity: 0.5;
+}
+
+
+.linkedin-invert{
+    background-color: white;
+    color: rgb(10,102,194);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    border: 1px solid rgb(10,102,194);
+    border-radius: 50px;
+    width: 100px;
+    height: 40px; 
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.linkedin-invert:hover{
+    opacity: 0.5;
+}
+
+.linkedin-invert:active{
+    opacity: 0.5;
+}
