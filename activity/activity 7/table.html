@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <link rel="stylesheet" href="pagination.css">
+    <link rel="icon" href="favicon.jpg" type="image/jpeg">
+     <style>
+        html{
+            background-color: #261627;
+            color: #ebdfdc;
+        }
+     </style>
+</head>
+   
+
+<body class="colors">
+    <h1 style="font-family: Arial, Helvetica, sans-serif; text-align: left;">Responsive Table</h1>
+    <h6>To sir Radam.. Mao rani naa sa amo COR</h6>
+    <h5 style="font-family: Arial, Helvetica, sans-serif; text-align: center;">This is a simple responsive table.</h5>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Section</th>
+                <th>Subject</th>
+                <th>Description</th>
+                <th>Unit</th>
+                <th>Time</th>
+                <th>Day</th>
+                <th>Room</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CT 45</td>
+                <td>GD Tech 326</td>
+                <td>Web Design</td>
+                <td>5.00</td>
+                <td>7-12nn/1-4pm</td>
+                <td>TF</td>
+                <td>AB 3C</td>
+            </tr>
+            <tr>
+                <td>CT 46</td>
+                <td>GD 3125</td>
+                <td>Interactive Media</td>
+                <td>3.00</td>
+                <td>7-12nn</td>
+                <td>Th</td>
+                <td>AB 4B</td>
+            </tr>
+            <tr>
+                <td>CT 47</td>
+                <td>GD Elec 329</td>
+                <td>Business Venture in Multimedia</td>
+                <td>3.00</td>
+                <td>1-4pm</td>
+                <td>W</td>
+                <td>AB 4c</td>
+            </tr>
+            <tr>
+                <td>CT48</td>
+                <td>GD 3217</td>
+                <td>Industrial Project Research 2</td>
+                <td>3.00</td>
+                <td>7-12nn/8-9am</td>
+                <td>MW</td>
+                <td>AB 3D</td>
+            </tr>
+            <tr>
+                <td>CT 49</td>
+                <td>GD-MGT</td>
+                <td>Assets and Business Creation</td>
+                <td>3.00</td>
+                <td>1-4pm</td>
+                <td>M</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>CT 50</td>
+                <td>IM 323</td>
+                <td>Personne Administration</td>
+                <td>3.00</td>
+                <td>1-4pm</td>
+                <td>T</td>
+                <td>ABRB</td>
+            </tr>
+            <tr>
+                <td>CT 51</td>
+                <td>IM 324</td>
+                <td>Organizationa Behavior</td>
+                <td>3.00</td>
+                <td>1-4pm</td>
+                <td>Th</td>
+                <td> 1 </td>
+            </tr>
+            <tr>
+                <td>CT 52</td>
+                <td>FOLA 2</td>
+                <td>Nihonggo 2/ Korean 2/ Chinese 2</td>
+                <td>3.00</td>
+                <td>9-12nn</td>
+                <td>W</td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+<center>
+    <div class="sliders">
+        <button onclick="prev()" id="prev" class="page"> << </button>
+        <a href ="activity7.html" class="button">1</a>
+        <a href="video.html" class="button">2</a>
+        <a href="table.html" class="button">3</a>
+        <a href="colorchanger.html" class="button">4</a>
+        <button onclick="next()" class="page"> >> </button>
+    </div>
+    <script>
+        function prev(){
+            window.location.href= 'video.html';
+        }
+        function next (){
+            window.location.href='colorchanger.html';
+        }
+    </script>
+</center>
+</html>

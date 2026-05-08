@@ -1,0 +1,51 @@
+.bootstrap{
+    background-color: rgb(121,82,179);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: small;
+    border: none;
+    border-radius: 5px;
+    width: 120px;
+    height: 40px;
+    padding: 10px;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right:10px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+    .bootstrap:hover{
+        opacity: 0.8;
+    } 
+    .bootstrap:active{
+        opacity: 0.5;
+    } 
+
+
+.bootstrap-invert{
+    background-color: white;
+    color: rgb(108,117,125);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: small;
+    border: 1px solid rgb(108,117,125);
+    border-radius: 5px;
+    width: 120px;
+    height: 40px;
+    padding: 10px;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color opacity 0.15s;
+}
+
+    .bootstrap-invert:hover{
+        background-color: rgb(108,117,125);
+        color: white;
+    }
+    .bootstrap-invert:active{
+        opacity:1.0;
+    }
