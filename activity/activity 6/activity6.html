@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<title>Activity 6</title>
+<head>
+    <link rel="stylesheet" href="act.6.resources.css">
+</head>
+
+<body class="login">
+    <h1>Hello and Welcome</h1>
+    <h3>Please input to continue</h3>
+    <form action="activity6.html" method="post">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <button type="button" onclick="togglepassword()">Peek</button>
+        <script>
+            function togglepassword(){
+                const pwd = document.getElementById("password");
+                pwd.type = pwd.type === "password"? "text" : "password";
+            }
+        </script>
+        <button type="submit">Log In</button>
+    </form>
+</body>

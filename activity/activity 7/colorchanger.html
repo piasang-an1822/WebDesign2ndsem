@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="pagination.css">
+        <link rel="icon" href="favicon.jpg" type="image/jpeg">
+    </head>
+    <body>
+        <button class="button" onclick="Chameleon('#261627')">Change Color</button>
+        <script>
+            function Chameleon(color){
+                document.documentElement.style.backgroundColor = color;
+            }
+            document.documentElement.addEventListener("click", function(event){
+                if(event.target.tagName !== "BUTTON"){
+                    Chameleon('#edbddc');
+                }
+            });
+        </script>
+    </body>
+<center>
+    <div class="sliders">
+        <button onclick="prev()" id="prev" class="page"> << </button>
+        <a href ="activity7.html" class="button">1</a>
+        <a href="video.html" class="button">2</a>
+        <a href="table.html" class="button">3</a>
+        <a href="colorchanger.html" class="button">4</a>
+        <button onclick="next()" class="page"> >> </button>
+    </div>
+    <script>
+        function prev(){
+            window.location.href= 'table.html';
+        }
+        function next (){
+            window.location.href='activity7.html';
+        }
+    </script>
+</center>
+</html>

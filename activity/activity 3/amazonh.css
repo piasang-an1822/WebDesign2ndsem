@@ -1,0 +1,20 @@
+.amazon{
+    background-color: rgb(255,216,20);
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    width: 300px;
+    height: 40px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+.amazon:hover{
+    background-color: darkgoldenrod;
+}
+
+.amazon:active{
+    opacity: 0.2;
+}

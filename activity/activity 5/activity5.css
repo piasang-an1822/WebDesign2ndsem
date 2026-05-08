@@ -1,0 +1,33 @@
+.open{
+    background-color: purple;
+    background-image: url(Fede_Galizia_-_Portrait_of_Federico_Zuccari_-_WGA8432.jpg);
+    background-size:cover;
+    color: ivory;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 200%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center; 
+}
+.content{
+    max-width: 500px;
+    padding: 50px;
+    background-color: rgb(202, 57, 202);
+    grid-column: 50px  50px;
+    align-items: center;
+    border-radius: 30px;
+    margin-left: 10px;
+}
+
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    font-size: 250%;
+    padding-left: 50px;
+    padding-right: 10px;
+}
+p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 50%;
+}

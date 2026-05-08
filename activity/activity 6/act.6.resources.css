@@ -1,0 +1,58 @@
+ html{       
+    background-image: url(download\ \(4\).jpg);
+    background-size:cover;
+    background-position:top;
+    }
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    width: 300px;
+    margin: 0;
+}
+.login{
+    background-color: #ebdfdc;
+    color: #3c384c;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px  #926868;
+    width: 200px;
+    text-align: left;
+    margin-top: 100px;
+    margin-left: 50px;
+}
+h1{
+    text-align: center;
+    margin: 10px 10px 10px 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    font-style: oblique;
+}
+h3{
+    text-align: justify;
+    margin: 10px 10px 10px 10px;
+}
+input[type="text"], input[type="password"]{
+    width: 50%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 2px solid #4e3742;
+    border-radius: 10px;
+}
+button{
+    background-color: #261627;
+    color: #ebdfdc;
+    border:1px solid #261627;
+    border-radius: 3px;
+    padding: 5px;
+    cursor: pointer;
+    margin:10px 10px 10px 10px;
+    transition: background-color 0.12s ease, color 0.12s ease;
+}
+button:hover{
+    background-color:#ebdfdc;
+    color:#261627;
+}
